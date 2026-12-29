@@ -1,0 +1,17 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+*.zip
+*.bin
+**/Profil*.json
+**/Ziel.json
+*.tmp
+TestUI*.png
+Kameratest.txt
+Testbericht.txt
